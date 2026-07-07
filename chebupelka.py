@@ -3,11 +3,11 @@ import json, sys, subprocess
 import requests
 
 
-LLM_BASE_URL = "http://ip:port/v1"
-LLM_API_KEY = "..."
-LLM_MODEL = "..."
+LLM_BASE_URL = "http://localhost:11434/v1"
+LLM_API_KEY = "ollama"
+LLM_MODEL = "qwen2.5:7b"
 LLM_HEADERS = {"Content-Type": "application/json", "Authorization": f"Bearer {LLM_API_KEY}"}
-MAX_TURNS = 1000
+MAX_TURNS = 15
 
 SYSTEM_PROMPT = """\
 You are a coding agent. Your job is to help the user with programming tasks.
