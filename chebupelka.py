@@ -17,7 +17,7 @@ import requests
 
 LLM_BASE_URL = "http://localhost:11434/v1"
 LLM_API_KEY = "ollama"
-LLM_MODEL = "qwen2.5:7b"
+LLM_MODEL = "hf.co/empero-ai/Qwen3.8-4B-Distill-GGUF:Q4_K_M"
 LLM_HEADERS = {"Content-Type": "application/json", "Authorization": f"Bearer {LLM_API_KEY}"}
 MAX_TURNS = 15
 COMMAND_TIMEOUT = 120
